@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "title": "Budget Manager",
+    "description": "Aplicación para almacenar gastos y finanzas personales.",
+    "category": "App",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "image": "./utils/images/budget-manager.png",
+    "demo": "https://budgetmanager-app.netlify.app/",
+    "github": "https://github.com/MarcosASandes/budget-manager-app",
+    "doc": ""
+  },
+  {
+    "id": 2,
+    "title": "Lumen Studio",
+    "description": "Landing Page para un estudio de fotografía ficticio. No posee JavaScript.",
+    "category": "Landing Page",
+    "technologies": ["HTML", "CSS"],
+    "image": "./utils/images/lumen-studio.png",
+    "demo": "https://lumen-landing-page.netlify.app/",
+    "github": "https://github.com/MarcosASandes/lumen-landing",
+    "doc": ""
+  },
+  {
+    "id": 3,
+    "title": "Carter Bento",
+    "description": "Bento para practicar el uso de grid y flexbox. Totalmente responsive.",
+    "category": "Bento",
+    "technologies": ["HTML", "CSS"],
+    "image": "./utils/images/carter-bento.png",
+    "demo": "https://carter-bento.netlify.app/",
+    "github": "https://github.com/MarcosASandes/carter-bento",
+    "doc": ""
+  },
+  {
+    "id": 4,
+    "title": "Listado con filtros",
+    "description": "Componente de listado con componentes funcionales.",
+    "category": "Component",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "image": "./utils/images/list-filters.png",
+    "demo": "https://list-filters-component.netlify.app/",
+    "github": "https://github.com/MarcosASandes/list-filters-component",
+    "doc": ""
+  },
+  {
+    "id": 5,
+    "title": "Tarjeta con redes sociales",
+    "description": "Componente de una tarjeta con redes sociales.",
+    "category": "Component",
+    "technologies": ["HTML", "CSS"],
+    "image": "./utils/images/social-links.png",
+    "demo": "https://social-links-card-component.netlify.app/",
+    "github": "https://github.com/MarcosASandes/social-links-component",
+    "doc": ""
+  },
+  {
+    "id": 6,
+    "title": "Carrito de compras",
+    "description": "App con un carrito de compras para cursos online.",
+    "category": "App",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "image": "./utils/images/courses-cart.png",
+    "demo": "https://cart-courses-component.netlify.app/",
+    "github": "https://github.com/MarcosASandes/courses-cart-app",
+    "doc": ""
+  },
+  {
+    "id": 7,
+    "title": "Simulador de envío de emails",
+    "description": "App que simula el envío de emails. Simulador de asincronía.",
+    "category": "App",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "image": "./utils/images/email-simulator.png",
+    "demo": "https://email-simulator-app.netlify.app/",
+    "github": "https://github.com/MarcosASandes/send-email-simulator-app",
+    "doc": ""
+  },
+  {
+    "id": 8,
+    "title": "Learnify",
+    "description": "Landing Page diseñada para una plataforma de cursos ficticio.",
+    "category": "Landing Page",
+    "technologies": ["HTML", "CSS"],
+    "image": "./utils/images/learnify.png",
+    "demo": "https://learnify-landing-page.netlify.app/",
+    "github": "https://github.com/MarcosASandes/learnify-landing",
+    "doc": ""
+  },
+  {
+    "id": 9,
+    "title": "Sync Bento",
+    "description": "Bento para practicar el uso de grid y flexbox. Totalmente responsive.",
+    "category": "Bento",
+    "technologies": ["HTML", "CSS"],
+    "image": "./utils/images/sync-bento.png",
+    "demo": "https://sync-bento.netlify.app/",
+    "github": "https://github.com/MarcosASandes/sync-bento",
+    "doc": ""
+  },
+  {
+    "id": 10,
+    "title": "Gestor de ideas",
+    "description": "App para guardar diversas ideas en local storage. Permite eliminarlas también.",
+    "category": "App",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "image": "./utils/images/idea-storage.png",
+    "demo": "https://idea-storage-app.netlify.app/",
+    "github": "https://github.com/MarcosASandes/idea-storage-app",
+    "doc": ""
+  },
+  {
+    "id": 11,
+    "title": "PixFind - Buscador de imágenes",
+    "description": "App para buscar imágenes con la API de Pixabay.",
+    "category": "App",
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "image": "./utils/images/pixfind.png",
+    "demo": "https://pixfind-app.netlify.app/",
+    "github": "https://github.com/MarcosASandes/pixfind-app",
+    "doc": ""
+  }
+]

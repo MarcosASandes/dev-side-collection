@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>dev-side | Proyectos</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="shortcut icon"
+      href="./utils/images/dev-side-icon.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="wrapper">
+        <section class="h_content">
+          <a href="#">
+            <span class="font-code">dev</span>
+            <span class="font-code">-</span>
+            <span class="font-code">side</span>
+            <span class="font-code">-</span>
+            <span class="font-code">collection</span>
+          </a>
+
+          <div class="h_mobile_menu">
+            <div class="mobile_icon_container">
+              <span class="material-symbols-outlined mobile_icon">menu</span>
+            </div>
+            <div class="mobile_menu">
+              <nav class="mobile_menu_nav">
+                <ul class="mobile_menu_nav_list list-points-none">
+                  <li class="mobile_menu_nav_item">
+                    <a class="mobileOption-link" href="#hero">Inicio</a>
+                  </li>
+                  <li class="mobile_menu_nav_item">
+                    <a class="mobileOption-link" href="#projects">Proyectos</a>
+                  </li>
+                  <li class="mobile_menu_nav_item">
+                    <a class="mobileOption-link" href="#contact">Contacto</a>
+                  </li>
+                  <li class="mobile_menu_nav_item">
+                    <a
+                      href="https://marcodevs.vercel.app/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn-portfolio"
+                    >
+                      Portfolio
+                      <span class="material-symbols-outlined"
+                        >arrow_outward</span
+                      >
+                    </a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+
+          <div class="h_desktop_menu">
+            <nav class="desktop_menu_nav">
+              <ul class="desktop_menu_nav_list list-points-none">
+                <li class="desktop_menu_nav_item">
+                  <a href="#hero" class="text-fill-color" data-text="Inicio"
+                    >Inicio</a
+                  >
+                </li>
+                <li class="desktop_menu_nav_item">
+                  <a
+                    href="#projects"
+                    class="text-fill-color"
+                    data-text="Proyectos"
+                    >Proyectos</a
+                  >
+                </li>
+                <li class="desktop_menu_nav_item">
+                  <a
+                    href="#contact"
+                    class="text-fill-color"
+                    data-text="Contacto"
+                    >Contacto</a
+                  >
+                </li>
+                <li class="desktop_menu_nav_item">
+                  <a
+                    href="https://marcodevs.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-portfolio"
+                  >
+                    Portfolio
+                    <span class="material-symbols-outlined">arrow_outward</span>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </section>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <div class="wrapper">
+        <div class="m_content__hero">
+          <!-- HERO -->
+          <section class="m_hero" id="hero">
+            <div class="m_hero_wrapper">
+              <div class="m_hero_info">
+                <h1>Pequeños proyectos, parte de un gran camino...</h1>
+                <p>
+                  Aquí encontrarás proyectos que he desarrollado mientras
+                  aprendía y exploraba HTML, CSS y JavaScript. Puede que, por sí
+                  solos, sean sencillos, pero cada uno representa algo que
+                  practiqué, aprendí o con lo que experimenté durante el
+                  proceso.
+                </p>
+                <div class="hero_actions">
+                  <a href="#projects" class="hero_btn hero_actions_primary"
+                    >Explorar proyectos</a
+                  >
+                  <a
+                    href="https://marcodevs.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hero_btn hero_actions_secondary"
+                    >Portfolio</a
+                  >
+                </div>
+              </div>
+              <div class="m_hero_illustration">
+                <img
+                  src="./utils/svgs/launch-illustration.svg"
+                  alt="Ilustración de cohete despegando"
+                />
+              </div>
+            </div>
+          </section>
+        </div>
+        <div class="m_content__projects">
+          <section class="m_projects" id="projects">
+            <div class="m_projects_heading">
+              <h2>Proyectos que he ido creando</h2>
+              <p>
+                Una colección de pequeños proyectos, componentes y experimentos.
+                Todo desarrollado con HTML, CSS y JavaScript.
+              </p>
+            </div>
+            <form id="filters_form" class="m_projects_filters">
+              <div class="m_projects_filters_bar">
+                <span class="material-symbols-outlined">search</span>
+                <input
+                  type="text"
+                  placeholder="Busca proyectos por título o descripción"
+                  id="txtProjectFilter"
+                />
+              </div>
+              <select id="slcCategory">
+                <option value="all">Seleccionar</option>
+              </select>
+              <button class="form_reset_btn">
+                <span class="material-symbols-outlined">delete</span>
+              </button>
+            </form>
+
+            <div class="m_projects_wrapper">
+              <div class="no_projects_data">
+                <div class="no_data_image_container">
+                  <img
+                    src="./utils/svgs/no-data-illustration.svg"
+                    alt="Ilustración de no data"
+                  />
+                </div>
+                <p>No se encontraron proyectos. Prueba con otros filtros.</p>
+              </div>
+
+              <!--DINÁMICO-->
+              <div class="m_projects_list"></div>
+            </div>
+          </section>
+        </div>
+        <div class="m_content__contact">
+          <section class="m_contact" id="contact">
+            <div class="m_contact_heading">
+              <h2>Contáctame</h2>
+              <p>
+                Puedes encontrarme en estas plataformas. Estaré feliz de
+                responderte.
+              </p>
+            </div>
+            <div class="m_contact_list">
+              <a
+                href="https://marcodevs.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact_item"
+              >
+                <div class="contact_item_image_container">
+                  <img
+                    src="./utils/svgs/web-svgrepo-com.svg"
+                    alt="Logo de web"
+                  />
+                </div>
+                <div class="contact_item_info">
+                  <h3>Portfolio</h3>
+                  <p>marcodevs.vercel.app</p>
+                </div>
+                <span class="material-symbols-outlined">arrow_outward</span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/marcos-sandes/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact_item"
+              >
+                <div class="contact_item_image_container">
+                  <img
+                    src="./utils/svgs/linkedin-svgrepo-com.svg"
+                    alt="Logo de LinkedIn"
+                  />
+                </div>
+                <div class="contact_item_info">
+                  <h3>LinkedIn</h3>
+                  <p>in/marcos-sandes</p>
+                </div>
+                <span class="material-symbols-outlined">arrow_outward</span>
+              </a>
+
+              <a
+                href="https://github.com/MarcosASandes"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact_item"
+              >
+                <div class="contact_item_image_container">
+                  <img
+                    src="./utils/svgs/github-svgrepo-com.svg"
+                    alt="Logo de GitHub"
+                  />
+                </div>
+                <div class="contact_item_info">
+                  <h3>GitHub</h3>
+                  <p>MarcosASandes</p>
+                </div>
+                <span class="material-symbols-outlined">arrow_outward</span>
+              </a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="wrapper">
+        <section class="f_content">
+          <div class="f_content_left">
+            <p>dev-side-collection</p>
+            <p>Marcos Sandes | @ 2026 dev-side-collection</p>
+          </div>
+
+          <div class="f_content_right">
+            <div class="right_info">
+              <p>Hecho con</p>
+              <div class="right_info_tech">
+                <div class="right_info_tech_item">
+                  <img
+                    src="./utils/svgs/html-svgrepo-com.svg"
+                    alt="Ícono / logo de HTML"
+                  />
+                </div>
+
+                <div class="right_info_tech_item">
+                  <img
+                    src="./utils/svgs/css-svgrepo-com.svg"
+                    alt="Ícono / logo de CSS"
+                  />
+                </div>
+
+                <div class="right_info_tech_item">
+                  <img
+                    src="./utils/svgs/js-svgrepo-com.svg"
+                    alt="Ícono / logo de JS"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </footer>
+
+    <script src="./js/app.js" type="module"></script>
+  </body>
+</html>
